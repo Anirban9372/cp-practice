@@ -17,6 +17,8 @@ void solve()
     {
         gap.push_back(v[i + 1] - v[i]);
     }
+    int g = *max_element(gap.begin(), gap.end());
+    int tail = 2 * (x - v[n - 1]);
 }
 
 int main()
