@@ -1,0 +1,1 @@
+{"name":"Local: C","url":"/home/anirban/projects/cp-practice/codeforces/contests/197/C.cpp","tests":[{"id":1797262430908,"input":"3\n5\n1 2 1 3 2\n4\n1 2 2 1\n5\n1 2 3 4 1\n","output":"2\n1\n1\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"/home/anirban/projects/cp-practice/codeforces/contests/197/C.cpp","group":"local","local":true}
