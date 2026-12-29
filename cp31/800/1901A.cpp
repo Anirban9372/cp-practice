@@ -12,13 +12,13 @@ void solve()
     {
         cin >> v[i];
     }
-    vector<int> gap;
-    for (int i = 0; i < n; i++)
+    int g = v[0];
+    for (int i = 1; i < n; i++)
     {
-        gap.push_back(v[i + 1] - v[i]);
+        g = max(g, v[i] - v[i - 1]);
     }
-    int g = *max_element(gap.begin(), gap.end());
     int tail = 2 * (x - v[n - 1]);
+    cout << max(tail, g) << "\n";
 }
 
 int main()
